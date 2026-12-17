@@ -8,7 +8,7 @@ using System.Windows.Forms;
 partial class MainForm {
  const string ServerUrl="https://lgbmydngxrhmxgnidfqe.supabase.co";
  const string PublicKey="sb_publishable_i1y4XpexKpF7vW0DfJ-AYA_JNzSYLtM";
- const string AppVersion="2.13.6";
+ const string AppVersion="2.13.7";
  Timer updateTimer=new Timer(); bool updateBusy; string updateState="not_checked";
 
  const string ReleaseRoot="https://github.com/orabinskiy-cyber/factoria/releases/download/";
