@@ -1,0 +1,9 @@
+Factoria 2.13.1 — pilot update
+Existing 2.13.0 installation: no SQL changes. Build on Windows with build.bat, then run Factoria_Setup.exe after closing the existing app. Upload index.html only if you want the dashboard version counter updated. Test announcements during an alert; the alert window remains topmost, announcement window is not topmost.
+
+1. Supabase SQL Editor: run activation SQL from earlier chat if not already applied, then server.sql, then announcements.sql once.
+2. Upload index.html to GitHub Pages root.
+3. Build on Windows using build.bat. Test on one activated PC.
+4. Send a test message, verify delivery and read, edit and cancel.
+Delivery means server returned a message for retrieval, not proof of display. Recipients are existing active devices at send time. Read confirmation requires connectivity; retry if offline.
+Remote settings and automatic updates are not implemented in this release. No Windows compilation or live database test performed.
