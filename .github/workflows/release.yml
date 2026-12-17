@@ -46,5 +46,5 @@ jobs:
           if gh release view "$TAG" >/dev/null 2>&1; then
             echo 'Release already exists; not overwriting'
           else
-            gh release create "$TAG" Factoria_Setup.exe SHA256SUMS.txt --target "$GITHUB_SHA" --title "Factoria $TAG" --notes 'Automated Windows build; test before publishing.' --draft
+            gh release create "$TAG" Factoria_Setup.exe SHA256SUMS.txt --target "$GITHUB_SHA" --title "Factoria $TAG" --notes 'TEST channel candidate. Promote only after explicit approval.' --draft --prerelease
           fi
